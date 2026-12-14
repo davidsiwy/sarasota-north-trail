@@ -285,7 +285,7 @@ function plane(o,file,y){const t=new THREE.TextureLoader().load(file,()=>{const 
  const m=new THREE.Mesh(new THREE.PlaneGeometry(o.w,o.h),new THREE.MeshBasicMaterial({map:t}));m.rotation.x=-Math.PI/2;m.position.set(o.cx,y,-o.cy);scene.add(m);}
 function label(t,x,y,h,sc,bg,fg,near){const cv=document.createElement('canvas');cv.width=1024;cv.height=200;const c=cv.getContext('2d');c.font='bold 92px "Public Sans",sans-serif';const w=Math.min(1000,c.measureText(t).width+70);
  c.fillStyle=bg;c.beginPath();c.roundRect((1024-w)/2,24,w,150,30);c.fill();c.fillStyle=fg;c.textAlign='center';c.textBaseline='middle';c.fillText(t,512,100,960);
- const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false}));sp.position.set(x,h,-y);sp.scale.set(sc,sc*0.195,1);if(near){sp.userData.near=near;lod.push(sp);}return sp;}
+ const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false}));sp.position.set(x,h,-y);sp.scale.set(sc,sc*0.195,1);if(near){sp.near=near;lod.push(sp);}return sp;}
 function disc(t,x,y,h,s){const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');c.fillStyle='#ffd84a';c.beginPath();c.arc(64,64,58,0,7);c.fill();c.fillStyle='#101418';c.font='bold 60px "Public Sans",sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(t,64,68);
  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false}));sp.position.set(x,h,-y);sp.scale.set(s,s,1);return sp;}
 fetch('data.json').then(r=>r.json()).then(d=>{D=d;window.__B=Math.round(d.sale_bench).toLocaleString('en-US');build();page();setMode('blk');}).catch(e=>{document.getElementById('load').textContent='Data se nepodařilo načíst.';console.error(e);});
@@ -321,9 +321,9 @@ function build(){
  D.nb.forEach(n=>{const m=new THREE.MeshLambertMaterial({color:NBC[n.t]||0xdddddd});
   n.r.forEach(r=>{const e=extrude(r,n.fl*VS,m);e.userData={nb:n};nbG.add(e);nbG.add(new THREE.LineSegments(new THREE.EdgesGeometry(e.geometry,30),new THREE.LineBasicMaterial({color:0x101418,transparent:true,opacity:0.5})));});
   const sp=label(n.y+' · '+n.t+(n.u>1?' · '+n.u+' b.':''),n.c[0],n.c[1],n.fl*VS+14,52,'#101418','#ffffff',1100);sp.userData={nb:n};nbG.add(sp);});
- D.pipe.forEach(p=>{const c=PST[p.st];
-  const pin=new THREE.Mesh(new THREE.CylinderGeometry(3,3,90,8),new THREE.MeshBasicMaterial({color:c[0]}));pin.position.set(p.c[0],45,-p.c[1]);pipeG.add(pin);
-  const sp=label(p.n,p.c[0],p.c[1],100,95,c[0],c[1],3000);sp.userData={pipe:p};pipeG.add(sp);});
+ D.pipe.forEach(p=>{const c=PST[p.st];const H=p.fl?5+3.3*(p.fl-1):20;const mat=new THREE.MeshLambertMaterial({color:new THREE.Color(c[0]),transparent:true,opacity:0.92});
+  (p.m||[]).forEach(rs=>{const e=band(rs,H,mat);e.userData={pipe:p};pipeG.add(e);pipeG.add(new THREE.LineSegments(new THREE.EdgesGeometry(e.geometry,30),new THREE.LineBasicMaterial({color:0x101418,transparent:true,opacity:0.5})));});
+  const sp=label(p.n+(p.fl?', '+p.fl+' p.':''),p.c[0],p.c[1],H+30,95,c[0],c[1],3000);sp.userData={pipe:p};pipeG.add(sp);});
  const VC={chytry:['#16a34a','Chytrý nákup'],zvazit:['#f59e0b','Zvážit'],doplnek:['#64748b','Jen jako doplněk']};window.VC=VC;
  D.sale.forEach((s,k)=>{const col=VC[s.v][0];const m=new THREE.MeshLambertMaterial({color:col,transparent:true,opacity:0.8});s.ids.forEach(id=>{const f=byId[id];if(!f)return;f.r.forEach(r=>{const e=extrude(r,4,m);e.userData={sale:s};saleG.add(e);saleG.add(lineOf(r,4.3,0x101418,0.9));});});
   const pin=new THREE.Mesh(new THREE.CylinderGeometry(2.5,2.5,70,8),new THREE.MeshBasicMaterial({color:col}));pin.position.set(s.c[0],35,-s.c[1]);saleG.add(pin);
@@ -455,7 +455,7 @@ function showSale(s){const col=VC[s.v][0];
 function showCon(c){const b=D.blocks.find(x=>x.i===c.i);fly(c.c[0],c.c[1],Math.max(260,Math.sqrt(c.ac*4047)*2.8));
  info(`<h3>Blok ${c.i} po výstavbě</h3><p>${esc(c.rule)}</p><table><tr><td>Bytů při max. hustotě</td><td><b>${c.units}</b></td></tr><tr><td>Bytů bez přezonování</td><td>${c.base}</td></tr><tr><td>Pater</td><td>${c.fl}${c.tfl?' (věž)':''}</td></tr><tr><td>Přízemí u silnice</td><td>${c.flex.toLocaleString('cs-CZ')} sqft</td></tr><tr><td>Pozemky (odhad)</td><td>${musd(c.land)}${b&&b.top>c.land?' až '+musd(b.top):''}</td></tr><tr><td>Pozemek na byt</td><td>${usd(c.lpu)}</td></tr><tr><td>Plocha</td><td>${cz(c.ac)} akru</td></tr></table>${c.park?'<p style="margin-top:8px">Uprostřed veřejný park kolem 1 akru.</p>':''}${b?`<p style="margin-top:8px"><a href="#" id="toB">Parcely a majitelé bloku</a></p>`:''}`);
  const tb=document.getElementById('toB');if(tb)tb.onclick=e=>{e.preventDefault();setMode('blk');showBlock(b);};}
-function showPipe(p){info(`<h3>${esc(p.n)}</h3><p><span class="cat" style="background:${PST[p.st][0]};color:${PST[p.st][1]}">${p.st}</span></p><p style="margin-top:6px;color:var(--ink)">${esc(p.d)}</p>`);}
+function showPipe(p){info(`<h3>${esc(p.n)}</h3><p><span class="cat" style="background:${PST[p.st][0]};color:${PST[p.st][1]}">${p.st}</span></p><p style="margin-top:6px;color:var(--ink)">${esc(p.d)}</p>${p.fl?`<table><tr><td>Pater</td><td>${p.fl}${p.est?' (orientačně)':''}</td></tr></table>`:''}`);}
 function showParcel(f){hl([f.id]);
  const rows=[['Kategorie',C[f.k][2]+(f.row===2?' (2. řada)':'')],['Blok',f.blk?'Blok '+f.blk:'–'],['Majitel',f.o],['Prodejnost',f.sale?'na prodej':Ltxt(f.L)+(f.dev?', majitel skupuje':'')],['Tržní odhad',usd(f.est)+' ('+usd(f.lo)+' až '+usd(f.hi)+')'],['Z toho pozemek (county)',usd(f.lv)],['Poslední prodej',f.sp?usd(f.sp)+(f.sy?' ('+f.sy+')':''):'–'],['Budova',(f.ty||'–')+(f.yr?', '+f.yr:'')+(f.k!=='vacant'?', '+f.fl+' p.':'')],['Zóna / max. výška',(f.z||'–')+' / '+f.hmax+' pater'],['Výměra',cz(f.ac)+' akru'],['Kontrola',f.sv||'–'],['Projekt u města',f.proj||'žádný']];
  info(`<h3>${esc(f.a||f.id)}</h3><p>Parcela ${esc(f.id)}</p><table>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table>${f.blk?`<p style="margin-top:8px"><a href="#" id="toB">Celý blok ${f.blk}</a></p>`:''}`);
@@ -478,7 +478,7 @@ tg('bTop',()=>{const t=ctl.target.clone();const d=cam.position.distanceTo(t);ani
 let fr=0;
 const loop=now=>{requestAnimationFrame(loop);
  if(A){let k=Math.min(1,(now-A.s)/900);k=k<.5?2*k*k:1-(-2*k+2)**2/2;cam.position.lerpVectors(A.p0,A.p,k);ctl.target.lerpVectors(A.t0,A.t,k);if(k===1)A=null;}
- if(++fr%6===0)lod.forEach(s=>{s.visible=cam.position.distanceTo(s.position)<s.userData.near;});
+ if(++fr%6===0)lod.forEach(s=>{s.visible=cam.position.distanceTo(s.position)<s.near;});
  ctl.update();ren.render(scene,cam);};
 requestAnimationFrame(loop);
 }
