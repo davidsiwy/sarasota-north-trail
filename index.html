@@ -323,7 +323,7 @@ function build(){
   const sp=label(n.y+' · '+n.t+(n.u>1?' · '+n.u+' b.':''),n.c[0],n.c[1],n.fl*VS+14,52,'#101418','#ffffff',1100);sp.userData={nb:n};nbG.add(sp);});
  D.pipe.forEach(p=>{const c=PST[p.st];
   const pin=new THREE.Mesh(new THREE.CylinderGeometry(3,3,90,8),new THREE.MeshBasicMaterial({color:c[0]}));pin.position.set(p.c[0],45,-p.c[1]);pipeG.add(pin);
-  const sp=label(p.n+' · '+p.st,p.c[0],p.c[1],100,150,c[0],c[1]);sp.userData={pipe:p};pipeG.add(sp);});
+  const sp=label(p.n,p.c[0],p.c[1],100,95,c[0],c[1],3000);sp.userData={pipe:p};pipeG.add(sp);});
  const VC={chytry:['#16a34a','Chytrý nákup'],zvazit:['#f59e0b','Zvážit'],doplnek:['#64748b','Jen jako doplněk']};window.VC=VC;
  D.sale.forEach((s,k)=>{const col=VC[s.v][0];const m=new THREE.MeshLambertMaterial({color:col,transparent:true,opacity:0.8});s.ids.forEach(id=>{const f=byId[id];if(!f)return;f.r.forEach(r=>{const e=extrude(r,4,m);e.userData={sale:s};saleG.add(e);saleG.add(lineOf(r,4.3,0x101418,0.9));});});
   const pin=new THREE.Mesh(new THREE.CylinderGeometry(2.5,2.5,70,8),new THREE.MeshBasicMaterial({color:col}));pin.position.set(s.c[0],35,-s.c[1]);saleG.add(pin);
@@ -396,7 +396,7 @@ function heroStrip(){
  img.onload=draw;draw();new ResizeObserver(draw).observe(box);
 }
 
-const DESC={blk:'Skóre 0 až 100, rozpočet od odhadu po nabídkové ceny.',asm:'Firmy s více parcelami.',buy:'Změna majitele od 2019, barva podle roku.',nb:'Dokončeno od 2015, bez rodinných domů.',sale:'Aktivní inzeráty do 200 m od US 41.',con:'Max. hustota podle předpisů.',pipe:'Staví se, schváleno, v řízení, na prodej.'};
+const DESC={blk:'Skóre 0 až 100, rozpočet od odhadu po nabídkové ceny.',asm:'Firmy s více parcelami.',buy:'Změna majitele od 2019, barva podle roku.',nb:'Dokončeno od 2015, bez rodinných domů.',sale:'Aktivní inzeráty do 200 m od US 41.',con:'Max. hustota podle předpisů.',pipe:'Jen projekty, které se staví, mají povolení nebo jsou v řízení u města.'};
 function setMode(m){mode=m;
  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
  catG.visible=['blk','asm','pipe','sale'].includes(m);conG.visible=m==='con';saleG.visible=m==='sale';blkG.visible=m==='blk';asmG.visible=m==='asm';buyG.visible=m==='buy';nbG.visible=m==='nb';pipeG.visible=m==='pipe';
