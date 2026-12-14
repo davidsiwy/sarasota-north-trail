@@ -399,7 +399,7 @@ function heroStrip(){
 const DESC={blk:'Skóre 0 až 100, rozpočet od odhadu po nabídkové ceny.',asm:'Firmy s více parcelami.',buy:'Změna majitele od 2019, barva podle roku.',nb:'Dokončeno od 2015, bez rodinných domů.',sale:'Aktivní inzeráty do 200 m od US 41.',con:'Max. hustota podle předpisů.',pipe:'Jen projekty, které se staví, mají povolení nebo jsou v řízení u města.'};
 function setMode(m){mode=m;
  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
- catG.visible=['blk','asm','pipe','sale'].includes(m);conG.visible=m==='con';saleG.visible=m==='sale';blkG.visible=m==='blk';asmG.visible=m==='asm';buyG.visible=m==='buy';nbG.visible=m==='nb';pipeG.visible=m==='pipe';
+ catG.visible=['blk','asm','sale'].includes(m);conG.visible=m==='con';saleG.visible=m==='sale';blkG.visible=m==='blk';asmG.visible=m==='asm';buyG.visible=m==='buy';nbG.visible=m==='nb';pipeG.visible=m==='pipe';
  document.getElementById('pdesc').textContent=DESC[m];renderList();renderLeg();}
 document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setMode(b.dataset.m);});
 function renderLeg(){const L=document.getElementById('leg');
