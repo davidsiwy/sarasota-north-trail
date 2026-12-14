@@ -5,222 +5,283 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>US 41 Sarasota skupování pozemků</title>
-<meta name="claude:search" content="Investor briefing on land assembly along North Tamiami Trail (US 41) in Sarasota, Florida, between downtown and the airport. Explains the location, growth since 2015, zoning and height limits, who owns and who is assembling land, and price estimates, with an interactive 3D satellite map of buyable parcels, scored blocks, purchases since 2019, new construction and the project pipeline.">
+<meta name="claude:search" content="Investor briefing on land assembly along North Tamiami Trail (US 41) in Sarasota, Florida, between downtown and the airport: location and growth, an interactive 3D satellite map, smart buys currently listed for sale, a Gasworx-style redevelopment study with unit counts, zoning and height rules, and who owns the land.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,800;125,800&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mut:light-dark(#5b6470,#9aa3ad);--line:light-dark(#e3e6ea,#2a3138);--card:light-dark(#f6f7f9,#171c22);--y:#ffd84a}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--ink:#0F2E33;--ink2:#163E44;--water:#1D5C63;--paper:#F5F7F6;--white:#fff;--line:#D7E0DE;--mut:#5C6E6C;--sign:#FFC83D;--mang:#2F7D4E;--amber:#E39B17;--slate:#64748B;
+ --disp:'Archivo',system-ui,sans-serif;--body:'Public Sans',system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
-h1{font-size:clamp(28px,4.4vw,48px);line-height:1.06;margin:0 0 12px;font-weight:700}
-h2{font-size:clamp(22px,2.6vw,30px);line-height:1.15;margin:0 0 10px}
-h3{font-size:17px;margin:0 0 4px}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
 a{color:inherit}
-button,label{font:inherit}
-.wrap{max-width:1240px;margin:auto;padding:0 20px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:focus-visible{outline:3px solid var(--sign);outline-offset:2px}
+h1,h2,h3{font-family:var(--disp);font-stretch:112%;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.02;font-weight:800;max-width:16ch}
+h3{font-size:19px;line-height:1.25;font-weight:600}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.lede{font-size:18px;color:var(--mut);max-width:62ch;margin-top:14px}
+section.s{padding:96px 0}
+.num{font-family:var(--disp);font-stretch:125%;font-weight:800;line-height:.95;letter-spacing:-.02em}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* nav */
+.top{position:sticky;top:0;z-index:20;background:rgba(15,46,51,.92);backdrop-filter:blur(8px);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:24px;height:56px}
+.brand{font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:16px;white-space:nowrap;text-decoration:none}
+.brand i{display:inline-block;width:10px;height:10px;background:var(--sign);margin-right:8px;transform:translateY(-1px)}
+.top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.top nav a{font-size:14px;text-decoration:none;padding:8px 12px;border-radius:6px;white-space:nowrap;opacity:.85}
+.top nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:calc(100vh - 56px)}
+.hero .txt{padding:72px 56px 56px max(28px,calc((100vw - 1200px)/2 + 28px));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(34px,3.9vw,56px);line-height:1;font-weight:800;font-stretch:125%;max-width:14ch}
+.hero .lede{color:#B9CBC9;font-size:19px;margin-top:24px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px;margin-top:34px;max-width:560px}
+.facts div{border-top:2px solid rgba(255,255,255,.18);padding-top:12px}
+.facts b{display:block;font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:36px;line-height:1}
+.facts span{font-size:14px;color:#B9CBC9}
+.facts .y b{color:var(--sign)}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:8px;font-size:15px}
+.btn.p{background:var(--sign);color:var(--ink)}
+.btn.g{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.strip{position:relative;background:#0a2226;min-height:520px}
+.strip canvas{position:absolute;inset:0;width:100%;height:100%}
+.strip .key{position:absolute;left:16px;bottom:16px;background:rgba(15,46,51,.88);border-radius:8px;padding:10px 12px;font-size:12.5px;display:grid;gap:5px}
+.strip .key span{display:flex;align-items:center;gap:8px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:56px}
+.why .num{font-size:clamp(38px,4vw,56px);color:var(--water);white-space:nowrap}
+.why h3{margin-top:12px}
+.why p{color:var(--mut);margin-top:8px;font-size:15.5px}
+.charts{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;margin-top:72px}
+.panelx{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px}
+.panelx p.m{color:var(--mut);font-size:15px;margin-top:6px;max-width:60ch}
+.cols{display:flex;align-items:flex-end;gap:6px;height:220px;margin-top:28px;border-bottom:1.5px solid var(--ink)}
+.cols div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12px;color:var(--mut)}
+.cols i{display:block;width:100%;background:var(--water);border-radius:4px 4px 0 0}
+.cols em{font-style:normal;font-weight:700;color:var(--ink);font-size:12px;margin-bottom:4px}
+.yrs{display:flex;gap:6px;margin-top:6px}.yrs span{flex:1;text-align:center;font-size:11.5px;color:var(--mut)}
+.steps{margin-top:28px;display:grid;gap:14px}
+.steps div{display:grid;grid-template-columns:96px minmax(0,1fr) 72px;align-items:center;gap:12px;font-size:14px}
+.steps i{display:block;height:26px;border-radius:5px;background:var(--ink)}
+.steps .o i{background:var(--sign)}
+.steps b{font-family:var(--disp);font-stretch:112%;text-align:right}
+.pipe{margin-top:56px}
+.pipe ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 40px}
+.pipe li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line);font-size:15px}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;height:fit-content;text-align:center;white-space:nowrap}
+.pipe li span.d{color:var(--mut)}
+
+/* map */
+#mapa{background:var(--ink);color:#fff;padding:72px 0 28px}
+#mapa .lede{color:#B9CBC9}
+#view{position:relative;height:calc(100vh - 80px);min-height:600px;border-radius:16px;overflow:hidden;background:#071a1d;margin:36px 20px 0}
+#view canvas{display:block;cursor:grab}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:#cfd6dd;font-size:14px;pointer-events:none}
+.tools{position:absolute;left:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tools button{background:rgba(15,46,51,.9);color:#fff;border:0;border-radius:8px;padding:8px 12px;min-height:38px;cursor:pointer;font:500 14px var(--body)}
+.tools button.on{background:var(--sign);color:var(--ink)}
+.leg{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px 14px;max-width:calc(100% - 430px);background:rgba(15,46,51,.9);color:#fff;border-radius:8px;padding:9px 12px;font-size:12.5px}
+.leg label,.leg span{display:flex;align-items:center;gap:6px}.leg label{cursor:pointer}
+aside{position:absolute;right:12px;top:12px;bottom:12px;width:390px;display:flex;flex-direction:column;gap:10px;color:var(--ink)}
+.card{background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-radius:12px;padding:14px 16px;font-size:14px}
+#info{max-height:46%;overflow:auto}
+#panel{flex:1;min-height:0;display:flex;flex-direction:column}
+.card h3{font-size:17px}
+.card p{color:var(--mut);font-size:13px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;background:#E6ECEB;border-radius:9px;padding:3px;margin-bottom:8px}
+.tabs button{border:0;background:transparent;color:var(--ink);border-radius:7px;padding:6px 2px;font:500 12px/1.2 var(--body);cursor:pointer;min-height:38px}
+.tabs button.on{background:var(--ink);color:#fff;font-weight:700}
+.list{overflow:auto;flex:1;margin-top:6px}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 6px;border-top:1px solid var(--line);cursor:pointer;border-radius:6px;font-size:13px}
+.row:hover,.row.sel{background:#EEF3F2}
+.row small{display:block;color:var(--mut);font-size:12px}
+.sc{background:var(--sign);color:var(--ink);font-weight:800;border-radius:7px;text-align:center;padding:4px 7px;min-width:34px;font-family:var(--disp)}
+.dot{width:10px;height:10px;border-radius:50%}
+.sec{font-size:12px;color:var(--mut);padding:10px 6px 4px;font-weight:700}
+.card table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+.card td{padding:5px 0;border-top:1px solid var(--line);vertical-align:top}
+.card td:first-child{color:var(--mut);width:42%}.card td:last-child{text-align:right}
+.bar{height:5px;border-radius:3px;background:var(--line);margin-top:3px}.bar i{display:block;height:5px;border-radius:3px;background:var(--ink)}
+.mem{font-size:12px;border-top:1px solid var(--line);padding:6px 0;cursor:pointer}.mem b{font-size:13px}
+.pill{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;color:#fff;margin-left:4px;font-weight:700}
+.cat{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 9px;color:#fff;white-space:nowrap}
+.src{font-size:12px;color:var(--mut)}
+@media(max-width:980px){aside{position:static;width:auto;margin:10px 0}#view{height:72vh}.leg{max-width:none}#info{max-height:none}.list{max-height:60vh}}
+
+/* sale */
+.sale{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;margin-top:48px;align-items:start}
+.feat{background:var(--white);border-radius:16px;border:1px solid var(--line);overflow:hidden}
+.feat .hd{background:var(--mang);color:#fff;padding:22px 26px}
+.feat .hd h3{font-size:26px;font-stretch:125%;font-weight:800;margin-top:10px}
+.feat .hd p{opacity:.85;margin-top:4px}
+.feat .bd{padding:24px 26px}
+.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.kv b{display:block;font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:28px;line-height:1.05}
+.kv span{font-size:13px;color:var(--mut)}
+.ul{margin:20px 0 0;padding-left:18px;font-size:15px}.ul li{margin:6px 0}.ul li.f{color:var(--mut)}
+.vs{margin-top:18px;font-size:14px;color:var(--mut)}
+.vs .track{position:relative;height:10px;background:#E6ECEB;border-radius:6px;margin:10px 0 6px}
+.vs .track i{position:absolute;top:-4px;width:3px;height:18px;border-radius:2px}
+.others{display:grid;gap:12px}
+.oth{background:var(--white);border:1px solid var(--line);border-left:5px solid;border-radius:12px;padding:16px 18px}
+.oth .t{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.oth h3{font-size:17px}
+.oth .pr{font-family:var(--disp);font-stretch:112%;font-weight:800;white-space:nowrap}
+.oth p{font-size:14px;color:var(--mut);margin-top:4px}
+.oth ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+.links{margin-top:12px;font-size:14px}.links a{margin-right:14px;font-weight:600}
+.crit{margin-top:22px;font-size:14px;color:var(--mut);max-width:70ch}
+
+/* vision */
+#vize{background:var(--white)}
+.cmp{display:grid;grid-template-columns:200px repeat(2,minmax(0,1fr));margin-top:48px;border-top:2px solid var(--ink)}
+.cmp>div{padding:16px 18px;border-bottom:1px solid var(--line);font-size:15px}
+.cmp .h{font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:18px}
+.cmp .h.us{background:var(--sign)}
+.cmp .k{color:var(--mut);font-size:14px;padding-left:0}
+.cmp .us{background:#FFF6D8}
+.cmp b{font-family:var(--disp);font-stretch:125%;font-size:24px}
+.ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;margin-top:56px}
+.ideas div{border-left:3px solid var(--sign);padding-left:16px}
+.ideas p{color:var(--mut);font-size:15px;margin-top:4px}
+.tbl{width:100%;border-collapse:collapse;margin-top:18px;font-size:14.5px}
+.tbl th{text-align:left;font-weight:500;color:var(--mut);font-size:13px;padding:8px 14px 8px 0;border-bottom:1.5px solid var(--ink)}
+.tbl td{padding:11px 14px 11px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl td:first-child{white-space:normal}
+.tbl tr.tot td{font-weight:700;border-bottom:0}
+.scroll{overflow-x:auto}
+.mkt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:56px}
+.mkt b{display:block;font-family:var(--disp);font-stretch:125%;font-weight:800;font-size:30px;color:var(--water)}
+.mkt p{font-size:14.5px;color:var(--mut);margin-top:6px}
+
+/* rules */
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:56px;align-items:start}
+.stack{display:flex;flex-direction:column-reverse;gap:3px;height:303px}
+.stack i{display:block;height:14px;background:var(--water);border-radius:2px}
+.stack.y i{background:var(--sign)}
+.stack.g i{background:#B8C6C4}
+.ladder .lb{margin-top:14px}
+.ladder .lb b{font-family:var(--disp);font-stretch:125%;font-size:26px;display:block;line-height:1}
+.ladder .lb p{font-size:14px;color:var(--mut);margin-top:6px}
+.note{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.note div{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.note p{color:var(--mut);font-size:15px;margin-top:6px}
+
+/* owners */
+#vlastnici{background:var(--white)}
+.own{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 48px;margin-top:48px}
+.own h3{display:flex;align-items:center;gap:10px}
+.own ul{list-style:none;margin:12px 0 0;padding:0}
+.own li{padding:12px 0;border-top:1px solid var(--line);font-size:14.5px}
+.own li b{font-size:15px}
+.own li .m{color:var(--mut);font-size:13.5px;margin-top:2px}
+footer{background:var(--ink);color:#B9CBC9;font-size:13px;padding:28px 0}
+
+@media(max-width:720px){.top nav{display:none}}
+@media(max-width:980px){.stack{height:auto}.hero{grid-template-columns:1fr}.hero .txt{padding:56px 28px}.strip{min-height:70vh}.why,.charts,.sale,.mkt,.note,.own,.ideas{grid-template-columns:1fr}.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.cmp{grid-template-columns:110px repeat(2,minmax(0,1fr))}section.s{padding:72px 0}.facts b{font-size:30px}}
 </style>
 </head>
 <body>
-<style>
-.hero{padding:28px 0 14px}
-.lead{font-size:18px;max-width:780px;margin:0 0 16px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:6px 0 8px}
-.kpi{background:var(--card);border-radius:12px;padding:12px 14px}
-.kpi b{display:block;font-size:26px;line-height:1.1}
-.kpi span{font-size:13px;color:var(--mut)}
-.kpi.hl{background:var(--y);color:#101418}.kpi.hl span{color:#3d3a20}
-.nav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
-.nav a{font-size:14px;text-decoration:none;background:var(--card);padding:6px 10px;border-radius:8px}
-</style>
-<header class="wrap hero">
-<h1>North Trail, Sarasota: pozemky podél US 41 mezi downtownem a letištěm</h1>
-<p class="lead" id="lead">Šest kilometrů hlavní silnice, která spojuje rostoucí downtown s letištěm, které od roku 2019 zdvojnásobilo počet cestujících. Na trase je pořád hodně starých motelů, prázdných pozemků a nízkých budov z 50. až 80. let, zatímco na obou koncích se staví. Tenhle podklad ukazuje, co tam je, kdo to vlastní, co se dá koupit a za kolik.</p>
-<div class="kpis" id="kpis"></div>
-<nav class="nav"><a href="#lokalita">Lokalita</a><a href="#mapa">3D mapa</a><a href="#rust">Jak to roste</a><a href="#regulace">Co se smí stavět</a><a href="#studie">Studie výstavby</a><a href="#vlastnici">Kdo vlastní</a><a href="#prodej">Na prodej</a><a href="#ceny">Ceny a rozpočet</a><a href="#rizika">Rizika</a><a href="#zdroje">Zdroje</a></nav>
-</header>
+<header class="top"><div class="wrap"><a class="brand" href="#"><i></i>North Trail</a>
+<nav><a href="#lokalita">Lokalita</a><a href="#mapa">3D mapa</a><a href="#prodej">Na prodej</a><a href="#vize">Vize</a><a href="#pravidla">Co se smí stavět</a><a href="#vlastnici">Kdo vlastní</a></nav></div></header>
 
-<style>
-section{padding:26px 0}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.box{background:var(--card);border-radius:12px;padding:16px 18px}
-.box p{margin:6px 0 0;font-size:15px}
-.box .big{font-size:30px;font-weight:700;line-height:1.1;display:block}
-.mut{color:var(--mut)}
-.src{font-size:12px;color:var(--mut)}
-</style>
-<section class="wrap" id="lokalita">
-<h2>Lokalita v kostce</h2>
-<p class="mut" style="max-width:820px;margin:0 0 14px">North Tamiami Trail (US 41) vede z downtownu Sarasoty na sever k letišti SRQ. Kolem trasy leží Ringling College, muzeum Ringling, New College a nový park The Bay Park u downtownu. Silnice desítky let upadala, protože obchod a hotely se po dostavbě dálnice I‑75 přesunuly na východ. Město od roku 2013 podporuje přestavbu zvláštní zónou North Trail Overlay a od roku 2023 sem začínají jít velké bytové projekty.</p>
-<div class="grid3">
-<div class="box"><span class="big">948 tis.</span><h3>obyvatel metropole</h3><p>Region North Port, Bradenton a Sarasota vyrostl mezi lety 2020 a 2025 o 13,2 %, zatímco celé USA o 3,1 %.</p><p class="src">USAFacts, Census 2025</p></div>
-<div class="box"><span class="big">4,5 mil.</span><h3>cestujících na letišti SRQ</h3><p>Rekord v roce 2025, meziročně +6,3 % a víc než dvojnásobek proti roku 2019. Letiště je na severním konci trasy.</p><p class="src">Business Observer, Observer 1/2026</p></div>
-<div class="box"><span class="big">$786 mil.</span><h3>staveb v downtownu</h3><p>Podle stavebních povolení se v downtownu staví nejméně 1 900 bytů ve více než tuctu projektů. Jižní konec trasy na to přímo navazuje.</p><p class="src">Herald‑Tribune přes Yahoo News</p></div>
-</div>
+<section class="hero">
+ <div class="txt">
+  <h1>Šest kilometrů US 41 mezi downtownem a letištěm</h1>
+  <p class="lede">North Tamiami Trail v Sarasotě vede mezi rostoucím downtownem a letištěm, které od roku 2019 zdvojnásobilo počet cestujících, a půda je tu pořád levná. Podél silnice stojí motely z 50. let, prázdné pozemky a nízké budovy. Tady je, co se dá koupit, za kolik a co se tu dá postavit.</p>
+  <div class="facts" id="facts"></div>
+  <div class="cta"><a class="btn p" href="#prodej">Nejlepší nabídky</a><a class="btn g" href="#mapa">Otevřít 3D mapu</a></div>
+ </div>
+ <div class="strip"><canvas id="strip" aria-label="Satelitní snímek trasy US 41 od downtownu po letiště s vyznačenými pozemky ke koupi"></canvas>
+  <div class="key"><span><i class="sw" style="background:#FFC83D"></i>Pozemky ke koupi</span><span><i class="sw" style="background:#3BD17F;border-radius:50%"></i>Teď na prodej</span><span><i class="sw" style="background:#fff;height:3px"></i>US 41</span></div>
+ </div>
 </section>
 
-<style>
-#mapa{padding:10px 0 18px}
-#mapa .head{padding:0 20px 10px;max-width:1240px;margin:auto}
-#view{position:relative;height:calc(100vh - 30px);min-height:560px;border-radius:14px;overflow:hidden;background:#0b0f14;margin:0 12px}
-#view canvas{display:block;cursor:grab}
-#load{position:absolute;inset:0;display:grid;place-items:center;color:#cfd6dd;font-size:14px;pointer-events:none}
-.tools{position:absolute;left:10px;top:10px;display:flex;flex-wrap:wrap;gap:6px}
-.tools button{background:rgba(16,20,24,.85);color:#fff;border:0;border-radius:8px;padding:8px 12px;min-height:38px;cursor:pointer;font-size:14px}
-.tools button.on{background:var(--y);color:#101418}
-.leg{position:absolute;left:10px;bottom:10px;display:flex;flex-wrap:wrap;gap:6px 12px;max-width:calc(100% - 410px);background:rgba(16,20,24,.85);color:#fff;border-radius:8px;padding:8px 12px;font-size:12px}
-.leg label{display:flex;align-items:center;gap:6px;cursor:pointer}
-.sw{width:11px;height:11px;border-radius:3px;display:inline-block;vertical-align:-1px}
-aside{position:absolute;right:12px;top:12px;bottom:12px;width:380px;display:flex;flex-direction:column;gap:10px}
-.card{background:color-mix(in srgb,var(--card) 95%,transparent);backdrop-filter:blur(6px);border-radius:12px;padding:12px 14px;font-size:14px}
-#info{max-height:44%;overflow:auto}
-#panel{flex:1;min-height:0;display:flex;flex-direction:column}
-.card h3{font-size:16px}
-.card p{margin:0;color:var(--mut);font-size:13px}
-.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;background:var(--line);border-radius:9px;padding:3px;margin-bottom:8px}
-.tabs button{border:0;background:transparent;color:var(--ink);border-radius:7px;padding:6px 2px;font-size:12px;line-height:1.2;cursor:pointer;min-height:40px}
-.tabs button.on{background:var(--bg);font-weight:700}
-.list{overflow:auto;flex:1;margin-top:6px}
-.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 6px;border-top:1px solid var(--line);cursor:pointer;border-radius:6px;font-size:13px}
-.row:hover,.row.sel{background:var(--line)}
-.row small{display:block;color:var(--mut);font-size:12px}
-.sc{background:var(--y);color:#101418;font-weight:700;border-radius:8px;text-align:center;padding:4px 7px;min-width:34px}
-.dot{width:10px;height:10px;border-radius:50%}
-.sec{font-size:12px;color:var(--mut);padding:8px 6px 2px;font-weight:700}
-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
-td,th{padding:5px 0;border-top:1px solid var(--line);vertical-align:top;text-align:left}
-.card td:first-child{color:var(--mut);width:40%}.card td:last-child{text-align:right}
-.bar{height:5px;border-radius:3px;background:var(--line);margin-top:3px}.bar i{display:block;height:5px;border-radius:3px;background:var(--ink)}
-.mem{font-size:12px;border-top:1px solid var(--line);padding:6px 0;cursor:pointer}
-.mem b{font-size:13px}
-.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:9px;color:#101418;margin-left:4px}
-@media(max-width:900px){aside{position:static;width:auto;margin:10px 12px}#view{height:70vh}.leg{position:static;max-width:none;margin:8px 12px}#info{max-height:none}.list{max-height:60vh}}
-</style>
-<section id="mapa">
-<div class="head"><h2>3D mapa trasy</h2><p class="mut" style="margin:0">Satelit 2025/26 a data county. Vpravo přepínáš pohledy: bloky ke koupi, vlastníci, nákupy od 2019, výstavba od 2015 a co se chystá. Kliknutím na řádek nebo parcelu uvidíš detail.</p></div>
-<div id="view"><div id="load">Načítám satelit a parcely…</div>
-<div class="tools"><button id="bEnv">Max. výška</button><button id="bTop">Pohled shora</button><button id="bHome">Celá trasa</button></div>
-<div class="leg" id="leg"></div>
-<aside>
-<div class="card" id="info"><h3>Klikni na řádek nebo parcelu</h3><p>Tažením otáčíš, pravým tlačítkem posouváš, kolečkem přibližuješ.</p></div>
-<div class="card" id="panel">
-<div class="tabs" id="tabs"><button data-m="blk" class="on">Bloky ke koupi</button><button data-m="sale">Na prodej</button><button data-m="con">Po výstavbě</button><button data-m="asm">Vlastníci</button><button data-m="buy">Nákupy 2019+</button><button data-m="nb">Výstavba 2015+</button><button data-m="pipe">Co se chystá</button></div>
-<p id="pdesc"></p>
-<div class="list" id="list"></div>
-</div>
-</aside>
-</div>
-<div class="leg" id="leg2" style="display:none"></div>
+<section class="s" id="lokalita"><div class="wrap">
+ <h2>Proč právě tady</h2>
+ <p class="lede">Silnice desítky let upadala, protože obchod a hotely se po dostavbě dálnice I‑75 přesunuly na východ. Teď ji tlačí růst z obou konců: downtown na jihu a letiště na severu. Kolem trasy leží Ringling College, muzeum Ringling a New College.</p>
+ <div class="why">
+  <div><div class="num">948 tis.</div><h3>obyvatel metropole</h3><p>Region North Port, Bradenton a Sarasota vyrostl mezi lety 2020 a 2025 o 13,2 %, celé USA o 3,1 %.</p></div>
+  <div><div class="num">4,5 mil.</div><h3>cestujících na letišti SRQ</h3><p>Rekord v roce 2025, víc než dvojnásobek proti roku 2019. Letiště je na severním konci trasy.</p></div>
+  <div><div class="num">$786 mil.</div><h3>staveb v downtownu</h3><p>Nejméně 1 900 bytů ve více než tuctu projektů. Jižní konec trasy na downtown přímo navazuje.</p></div>
+ </div>
+ <div class="charts">
+  <div class="panelx"><h3>Nové byty kolem trasy podle roku dokončení</h3><p class="m">Bytové domy, condo a hotely od 2015 v pásu kolem trasy, bez rodinných domů. Celkem <b id="nbU"></b> bytů.</p><div class="cols" id="chU"></div><div class="yrs" id="chY"></div></div>
+  <div class="panelx"><h3>Za kolik se prodávaly pozemky</h3><p class="m">Medián ceny za sqft pozemku u komerčních parcel na North Trail, bez downtownu.</p><div class="steps" id="chP"></div></div>
+ </div>
+ <div class="pipe"><h3>Co se kolem staví a chystá</h3><ol id="pipe"></ol></div>
+</div></section>
+
+<section id="mapa"><div class="wrap"><h2>Celá trasa ve 3D</h2><p class="lede">Satelit 2025/26 a data county. Vpravo přepínáš pohledy, kliknutím na řádek nebo parcelu uvidíš detail. Tažením otáčíš, pravým tlačítkem posouváš, kolečkem přibližuješ.</p></div>
+ <div id="view"><div id="load">Načítám satelit a parcely…</div>
+  <div class="tools"><button id="bEnv">Max. výška</button><button id="bTop">Pohled shora</button><button id="bHome">Celá trasa</button></div>
+  <div class="leg" id="leg"></div>
+  <aside>
+   <div class="card" id="info"><h3>Vyber řádek nebo parcelu</h3><p>Detail se ukáže tady.</p></div>
+   <div class="card" id="panel">
+    <div class="tabs" id="tabs"><button data-m="blk" class="on">Bloky ke koupi</button><button data-m="sale">Na prodej</button><button data-m="con">Po výstavbě</button><button data-m="asm">Vlastníci</button><button data-m="buy">Nákupy 2019+</button><button data-m="nb">Výstavba 2015+</button><button data-m="pipe">Co se chystá</button></div>
+    <p id="pdesc"></p><div class="list" id="list"></div>
+   </div>
+  </aside>
+ </div>
 </section>
 
-<style>
-.chart{display:grid;gap:6px;margin-top:10px}
-.cr{display:grid;grid-template-columns:90px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:14px}
-.cr .b{height:22px;border-radius:5px;background:var(--y)}
-.cr .b.dk{background:var(--ink)}
-.pipe{display:grid;gap:8px;margin-top:10px}
-.pi{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
-.st{font-size:12px;font-weight:700;border-radius:7px;padding:3px 8px;text-align:center;height:fit-content}
-</style>
-<section class="wrap" id="rust">
-<h2>Jak to tu roste</h2>
-<div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
-<div class="box"><h3>Nové byty v okolí trasy podle roku dokončení</h3><p class="mut">Bytové domy, condo a hotely dokončené od 2015 v pásu kolem trasy, bez rodinných domů. Celkem <b id="nbU"></b> bytů ve <b id="nbN"></b> budovách.</p><div class="chart" id="chU"></div></div>
-<div class="box"><h3>Za kolik se prodávaly pozemky na North Trail</h3><p class="mut">Medián kupní ceny na sqft pozemku u komerčních parcel u silnice, bez downtownu. Cena zahrnuje i staré budovy, ukazuje trend, ne přesnou cenu.</p><div class="chart" id="chP"></div><p class="src" style="margin-top:8px">Poslední zapsané prodeje, Sarasota County Property Appraiser</p></div>
-</div>
-<h3 style="margin-top:22px">Co se staví a chystá</h3>
-<div class="pipe" id="pipe"></div>
-</section>
+<section class="s" id="prodej"><div class="wrap">
+ <h2>Co je teď na prodej a stojí za to</h2>
+ <p class="lede">Prošli jsme LoopNet, Crexi a další inzerci k 14. 12. 2026. Každou nabídku na trase jsme přepočítali na cenu za byt, který tam jde postavit, a porovnali s naším odhadem a s mediánem v našich blocích.</p>
+ <div class="sale"><div id="feat"></div><div class="others" id="others"></div></div>
+ <p class="crit">Vyřazené: 4925 až 5025 N Tamiami (inzerát neaktivní od 2021), Cadillac Motel a Quality Inn (inzeráty už neběží) a pozemky na Fruitville, 4th St, 7th St a Central Ave, které leží 300 až 1 200 m od trasy.</p>
+</div></section>
 
-<section class="wrap" id="regulace">
-<h2>Co se smí stavět</h2>
-<div class="grid3">
-<div class="box"><h3>Většina trasy: 4 patra</h3><p>Zóna North Trail dovoluje 4 patra a 35 bytů na akr. Přezonováním na MU‑3 jde až na 105 bytů na akr a 5 pater (max 70 ft), když je 15 % bonusových bytů a aspoň 11 % všech bytů dostupných na 30 let. Takhle MCRT plánuje asi 300 bytů na 2,88 ac.</p></div>
-<div class="box"><h3>U downtownu: až 18 pater</h3><p>Florida Live Local Act dovoluje výšku nejvyšší zóny do 1 míle a 50 bytů na akr, pokud je 40 % bytů dostupných na 30 let, a schvaluje se jen na úřadě. Přímo v downtownu dává bonus až 200 bytů na akr. Takhle dostal 18 pater projekt Adagio. Severně od Ringling College strop zůstává 4 až 5 pater.</p></div>
-<div class="box"><h3>Sousedé umí projekt zastavit</h3><p>City Commission v 7/2025 zamítla 58 bytů na 1701 a 1715 N Tamiami po odporu condo The Strand. Calypso prošel jen 3:2. U letiště navíc platí výškové limity FAA. Přímé povolení bez hlasování (Live Local, administrativní site plan) snižuje riziko.</p></div>
-</div>
-</section>
+<section class="s" id="vize"><div class="wrap">
+ <h2>Nová čtvrť jako Gasworx v Tampě</h2>
+ <p class="lede">V Tampě skupoval Darryl Shaw přes 30 let pozemky v Ybor City, developer Kettler je zastavuje a česká PPF Real Estate v roce 2025 koupila většinový podíl v aktuální fázi. North Trail má podobnou výchozí pozici: rozdrobené staré pozemky mezi downtownem a dalším centrem.</p>
+ <div class="cmp" id="cmp"></div>
+ <div class="ideas">
+  <div><h3>Pětipatrové domy kolem dvora</h3><p>Na severu domy po obvodu bloku, uvnitř parkovací dům se zelenou střechou. Výškou jako La Unión a The Luisa v Gasworx.</p></div>
+  <div><h3>Věž u downtownu</h3><p>Na Palsar areálu a sousedních pozemcích až 18 pater, podobně jako výškové domy Gasworx směrem k downtownu.</p></div>
+  <div><h3>Park jako srdce čtvrti</h3><p>Bývalý mall u Ringling College dostane uprostřed veřejný park kolem 1 akru, jako Barrio Park v Gasworx.</p></div>
+  <div><h3>Přízemí do ulice</h3><p>Obchody, služby a lobby podél US 41. Gasworx má obchody jen na zhruba 3 % plochy, proto počítáme přízemí jako flexibilní.</p></div>
+ </div>
+ <h3 style="margin-top:64px">Kolik bytů se vejde do nejlepších bloků</h3>
+ <div class="scroll"><table class="tbl" id="conT"></table></div>
+ <div class="mkt">
+  <div><b>$212 700</b><p>za byt zaplatil kupec v 8/2026 za nový nájemní dům The Crossing at Palm Aire (315 bytů, 2023).</p></div>
+  <div><b>$165 až 400 tis.</b><p>stojí podle Florida Apartment Association postavit jeden nový nájemní byt.</p></div>
+  <div><b>15 %</b><p>nájemních bytů v Sarasota County stálo prázdných v dubnu 2025, o rok dřív 9,2 % (HUD).</p></div>
+ </div>
+</div></section>
 
+<section class="s" id="pravidla"><div class="wrap">
+ <h2>Co se tu smí postavit</h2>
+ <p class="lede">Výšku a hustotu určuje zóna. Bonusy za dostupné bydlení je zvedají, Live Local Act navíc dovoluje vysoké domy do 1 míle od downtownu bez hlasování zastupitelů.</p>
+ <div class="ladder">
+  <div><div class="stack g" data-f="4"></div><div class="lb"><b>4 patra</b><p>Zóna North Trail dnes, 35 bytů na akr.</p></div></div>
+  <div><div class="stack" data-f="5"></div><div class="lb"><b>5 pater</b><p>Po přezonování na MU‑3, až 105 bytů na akr, když 15 % bonusových bytů je dostupných na 30 let.</p></div></div>
+  <div><div class="stack g" data-f="10"></div><div class="lb"><b>10 pater</b><p>Olivette, nejvyšší dům aktuální fáze Gasworx, pro srovnání.</p></div></div>
+  <div><div class="stack y" data-f="18"></div><div class="lb"><b>18 pater</b><p>Live Local Act u downtownu, 40 % bytů dostupných na 30 let. Takhle prošel projekt Adagio.</p></div></div>
+ </div>
+ <div class="note">
+  <div><h3>Sousedé umí projekt zastavit</h3><p>City Commission v 7/2025 zamítla 58 bytů na 1701 a 1715 N Tamiami po odporu condo The Strand. Calypso prošel jen poměrem 3:2. Povolení přímo na úřadě, bez hlasování, toto riziko snižuje.</p></div>
+  <div><h3>U letiště platí limity FAA</h3><p>Severní konec trasy leží v ochranném pásmu letiště SRQ, kde výšku omezují letecké předpisy. Tam počítáme se 4 až 5 patry.</p></div>
+ </div>
+</div></section>
 
-<style>
-.gx{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0 4px}
-.gx div{border-top:2px solid var(--line);padding-top:6px;font-size:13px}.gx b{display:block;font-size:20px}
-.les{margin:8px 0 0;padding-left:18px;font-size:15px}.les li{margin:4px 0}
-.ct td,.ct th{padding:7px 12px 7px 0;white-space:nowrap}.ct td:first-child{white-space:normal}
-</style>
-<section class="wrap" id="studie">
-<h2>Studie: jak by to mohlo vypadat</h2>
-<p class="mut" style="max-width:820px">Vzorem je Gasworx v Tampě, kde se česká PPF podílí na přestavbě 50 akrů mezi historickým Ybor City a downtownem. Ve 3D mapě je to záložka Po výstavbě.</p>
-<div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(340px,1fr))">
-<div class="box"><h3>Gasworx, Ybor City, Tampa</h3>
-<p>Celkem plánuje kolem 5 000 bytů, přes 500 000 sqft kanceláří a 120 000 až 150 000 sqft obchodů na 50 akrech, tedy zhruba 100 bytů na akr. Domy mají 5 až 10 pater a směrem k downtownu se zvyšují.</p>
-<div class="gx"><div><b>317</b>La Unión, 5 pater, 2024</div><div><b>390</b>The Stevedore, 7 pater, 4/2026</div><div><b>376</b>Olivette, 10 pater, 2027</div><div><b>140</b>The Luisa, 5 pater, 2027</div></div>
-<p>Dál kancelářská budova na 6 pater (sídlo Grow Financial), tržnice ve skladu z 50. let, veřejný Barrio Park o velikosti 1 akru a koncertní sál Live Nation pro 4 300 lidí. Nájmy v La Unión jsou $1 741 až $5 069 měsíčně.</p>
-<p class="src">CoStar 10/2025, Business Observer 4/2026 a 12/2026, Florida YIMBY, Tampa Bay Business & Wealth</p></div>
-<div class="box"><h3>Kdo co dělá</h3>
-<p>Darryl Shaw přes 30 let skupoval pozemky v Ybor City. Developer Kettler projekt staví a řídí. PPF Real Estate v únoru 2025 koupila většinový podíl v aktuální fázi a Bank OZK na ni půjčila $182 M. Při zahájení parku v 12/2026 přibyl partner Mercatus Partners.</p>
-<p>Fáze jdou po blocích. První fáze přinesla byty La Unión a The Stevedore, druhá přidává Olivette, The Luisa, kanceláře a tržnici, park se začal stavět v 12/2026.</p>
-<p class="src">WUSF 2/2025, Property Forum, Business Observer 12/2026</p></div>
-</div>
-<h3 style="margin-top:22px">North Trail při stejném přístupu</h3>
-<div class="kpis" id="conK"></div>
-<ul class="les">
-<li>Severní bloky jako perimetrální domy na 5 pater s parkovacím domem uvnitř a zelenou střechou, výškou jako 5patrové La Unión a The Luisa.</li>
-<li>U downtownu (Palsar a sousední pozemky) věž až 18 pater, podobně jako Olivette a výškové domy Gasworx směrem k downtownu.</li>
-<li>Přízemí u silnice jako obchody, služby a lobby. Gasworx má obchody jen na zhruba 3 % podlahové plochy, proto počítáme přízemí jako flexibilní.</li>
-<li>Bývalý mall u Ringling College (blok 4) dostane uprostřed veřejný park kolem 1 akru jako centrum nové čtvrti.</li>
-</ul>
-<div class="scroll" style="margin-top:12px"><table class="own ct" id="conT"></table></div>
-<p class="src" style="margin-top:8px">Hustota podle předpisů města (MU‑3 až 105 bytů na akr, downtown až 200), omezená tím, co se fyzicky vejde do 5patrového domu s parkováním uvnitř bloku, při průměru 95 m² hrubé plochy na byt. Je to objemová studie, ne projekt.</p>
-<div class="grid3" style="margin-top:16px">
-<div class="box"><h3>Za kolik se prodávají hotové nájemní domy</h3><p>The Crossing at Palm Aire (315 bytů, 2023) se v 8/2026 prodal za $67 M, asi $212 700 za byt. The DeSota v downtownu (180 bytů, 2017) šel v roce 2019 za $446 000 za byt.</p><p class="src">Traded, Multi‑Housing News</p></div>
-<div class="box"><h3>Kolik stojí stavba</h3><p>Florida Apartment Association uvádí celkové náklady na nový nájemní byt $165 000 až $400 000. Mid‑rise dům na 4 až 5 pater s výtahy vychází na $250 až $350 za sqft hrubých nákladů stavby.</p><p class="src">Florida Apartment Association, Buildermuse 2026</p></div>
-<div class="box"><h3>Nájemní trh</h3><p>Podle HUD vzrostla neobsazenost nájemních bytů v Sarasota County za rok z 9,2 % na 15 % (duben 2025). V Manatee County byla 8,6 %.</p><p class="src">HUD přes Sarasota Magazine 3/2026</p></div>
-</div>
-</section>
-<style>
-.own{width:100%;font-size:14px}
-.own th{font-size:12px;color:var(--mut);font-weight:600}
-.own td,.own th{padding:9px 14px 9px 0}.own td:nth-child(n+3),.own th:nth-child(n+3){white-space:nowrap}
-.cat{display:inline-block;font-size:11px;font-weight:700;border-radius:7px;padding:2px 8px;color:#fff;white-space:nowrap}
-.scroll{overflow-x:auto}
-</style>
-<section class="wrap" id="vlastnici">
-<h2>Kdo vlastní a kdo skupuje</h2>
-<p class="mut" style="max-width:820px">Ve veřejné verzi jsou jména soukromých vlastníků nahrazená popisem. Většinu parcel drží jednotlivci, rodinné LLC a majitelé motelů, ne investiční skupiny. Firmy s více parcelami jsme rozdělili podle toho, co s nimi reálně dělají: kontrola v databázi projektů města a ve zprávách.</p>
-<div class="scroll"><table class="own" id="ownT"></table></div>
-</section>
+<section class="s" id="vlastnici"><div class="wrap">
+ <h2>Kdo pozemky vlastní</h2>
+ <p class="lede">Ve veřejné verzi jsou jména soukromých vlastníků nahrazená popisem. Většinu parcel drží jednotlivci, rodinné firmy a majitelé motelů, ne investiční skupiny. Firmy s více parcelami jsme rozdělili podle toho, co s nimi podle databáze projektů města a zpráv reálně dělají.</p>
+ <div class="own" id="own"></div>
+</div></section>
 
-<section class="wrap" id="prodej">
-<h2>Co je teď na prodej</h2>
-<p class="mut" style="max-width:820px">Prošli jsme LoopNet, Crexi a další inzerce k 14. 12. 2026. Bereme jen aktivní inzeráty do 200 m od US 41 a cenu přepočítáme na byt, který tam jde podle předpisů postavit. Laťkou je medián pozemku na byt v našich severních blocích, <b id="bench"></b>.</p>
-<div class="grid3" id="saleC" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))"></div>
-<p class="src" style="margin-top:10px">Vyřazené: 4925 až 5025 N Tamiami (inzerát neaktivní od 2021), Cadillac Motel na 4021 a Quality Inn na 1 N Tamiami (inzeráty už neběží), pozemky na Fruitville, 4th St, 7th St a Central Ave (300 až 1 200 m od trasy).</p>
-</section>
-<section class="wrap" id="ceny">
-<h2>Ceny a rozpočet</h2>
-<div class="grid3">
-<div class="box"><h3>Jak počítáme</h3><p>Odhadní cenu county násobíme <b id="mf"></b>, to je medián poměru kupní ceny k odhadu u <b id="nc"></b> kvalifikovaných komerčních prodejů v okolí za 2023 až 2025.</p></div>
-<div class="box"><h3>Nabídkové ceny jsou výš</h3><p>Allamanda Motel a Sun Dial (2,17 ac) jsou nabízené za $4,6 M, tedy kolem $49 za sqft pozemku. Náš odhad z county vychází na $2,5 M. Při jednání proto počítej s rozpětím mezi odhadem a nabídkou a s prémií za poslední parcely v bloku.</p></div>
-<div class="box"><h3>Nejlepší celky</h3><p id="clus"></p></div>
-</div>
-</section>
-
-<section class="wrap" id="rizika">
-<h2>Rizika a co ještě ověřit</h2>
-<div class="grid3">
-<div class="box"><h3>Záplavové zóny</h3><p>Část trasy u zálivu a kolem Whitaker Bayou může být v zóně AE. Mapový server FEMA nám při zpracování nevracel data, u vybraných bloků je potřeba zkontrolovat FIRM mapu.</p></div>
-<div class="box"><h3>Nájmy a ekologie</h3><p>Z dat county nejde vyčíst dlouhodobé nájmy provozoven. U bývalých čerpacích stanic a autoservisů je nutný environmentální průzkum (Phase I).</p></div>
-<div class="box"><h3>Kontakty</h3><p>Data county uvádějí majitele a korespondenční město. Telefony a e‑maily na lidi za LLC je potřeba dohledat přes Sunbiz a skip trace.</p></div>
-</div>
-<p class="src" style="margin-top:14px">Kategorie parcel jsou automatické z kódu využití, roku výstavby a pater, každá koupitelná parcela je zkontrolovaná na leteckém snímku 2025/26. Prodejnost je odhad z doby držení, typu majitele a stáří budovy.</p>
-</section>
-
-<section class="wrap" id="zdroje" style="padding-bottom:40px">
-<h2>Zdroje</h2>
-<ul style="font-size:14px;line-height:1.7;padding-left:18px" id="srcL"></ul>
-</section>
+<footer><div class="wrap">Stav k 14. 12. 2026. Odhady cen a počtu bytů jsou orientační.</div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
@@ -239,7 +300,7 @@ const musd=n=>'$'+(n/1e6).toFixed(1).replace('.',',')+' M';
 const cz=n=>String(n).replace('.',',');
 const Ltxt=L=>L>=90?'na prodej':L>=70?'vysoká':L>=50?'střední':L>=30?'nízká':'velmi nízká';
 const ASK=48.7;
-const scene=new THREE.Scene();scene.background=new THREE.Color(0x0b0f14);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x071a1d);
 const cam=new THREE.PerspectiveCamera(40,1,2,40000);
 const ren=new THREE.WebGLRenderer({antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
 view.prepend(ren.domElement);
@@ -258,10 +319,10 @@ const holed=rings=>{const s=shapeOf(rings[0]);rings.slice(1).forEach(h=>{const p
 function band(rs,h,mat){const g=new THREE.ExtrudeGeometry(holed(rs),{depth:h,bevelEnabled:false});g.rotateX(-Math.PI/2);return new THREE.Mesh(g,mat);}
 function plane(o,file,y){const t=new THREE.TextureLoader().load(file,()=>{const l=document.getElementById('load');if(l)l.remove();});t.anisotropy=ren.capabilities.getMaxAnisotropy();
  const m=new THREE.Mesh(new THREE.PlaneGeometry(o.w,o.h),new THREE.MeshBasicMaterial({map:t}));m.rotation.x=-Math.PI/2;m.position.set(o.cx,y,-o.cy);scene.add(m);}
-function label(t,x,y,h,sc,bg,fg,near){const cv=document.createElement('canvas');cv.width=1024;cv.height=200;const c=cv.getContext('2d');c.font='bold 92px Manrope,sans-serif';const w=Math.min(1000,c.measureText(t).width+70);
+function label(t,x,y,h,sc,bg,fg,near){const cv=document.createElement('canvas');cv.width=1024;cv.height=200;const c=cv.getContext('2d');c.font='bold 92px "Public Sans",sans-serif';const w=Math.min(1000,c.measureText(t).width+70);
  c.fillStyle=bg;c.beginPath();c.roundRect((1024-w)/2,24,w,150,30);c.fill();c.fillStyle=fg;c.textAlign='center';c.textBaseline='middle';c.fillText(t,512,100,960);
  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false}));sp.position.set(x,h,-y);sp.scale.set(sc,sc*0.195,1);if(near){sp.userData.near=near;lod.push(sp);}return sp;}
-function disc(t,x,y,h,s){const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');c.fillStyle='#ffd84a';c.beginPath();c.arc(64,64,58,0,7);c.fill();c.fillStyle='#101418';c.font='bold 60px Manrope,sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(t,64,68);
+function disc(t,x,y,h,s){const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');c.fillStyle='#ffd84a';c.beginPath();c.arc(64,64,58,0,7);c.fill();c.fillStyle='#101418';c.font='bold 60px "Public Sans",sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(t,64,68);
  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false}));sp.position.set(x,h,-y);sp.scale.set(s,s,1);return sp;}
 fetch('data.json').then(r=>r.json()).then(d=>{D=d;window.__B=Math.round(d.sale_bench).toLocaleString('en-US');DESC.sale=DESC.sale.replace('$.','$'+window.__B+'.');build();page();setMode('blk');}).catch(e=>{document.getElementById('load').textContent='Data se nepodařilo načíst.';console.error(e);});
 function build(){
@@ -314,31 +375,68 @@ function build(){
 }
 function page(){
  const buy=D.items.filter(f=>BUY.includes(f.k));
- const ac=buy.reduce((s,f)=>s+f.ac,0),est=buy.reduce((s,f)=>s+f.est,0);
- const nbU=D.nb.filter(n=>['Condo','Nájemní byty','Menší bytový dům'].includes(n.t)).reduce((s,n)=>s+n.u,0);
- document.getElementById('kpis').innerHTML=[[buy.length+' parcel','jde koupit',1],[cz(ac.toFixed(1))+' ac','plocha ke koupi'],[musd(est),'tržní odhad všech'],[D.blocks.length,'souvislých bloků'],[D.concept.reduce((s,c)=>s+c.units,0).toLocaleString('cs-CZ'),'bytů by se tu vešlo'],[nbU.toLocaleString('cs-CZ'),'nových bytů v okolí od 2015'],[D.removed,'vyřazeno (letiště, školy, řetězce)']].map(s=>`<div class="kpi${s[2]?' hl':''}"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
- const by={};D.nb.forEach(n=>{if(['Condo','Nájemní byty','Menší bytový dům'].includes(n.t))by[n.y]=(by[n.y]||0)+n.u;});
+ const ac=buy.reduce((s,f)=>s+f.ac,0);
+ const units=D.concept.reduce((s,c)=>s+c.units,0);
+ const RES=['Condo','Nájemní byty','Menší bytový dům'];
+ const nbU=D.nb.filter(n=>RES.includes(n.t)).reduce((s,n)=>s+n.u,0);
+ document.getElementById('facts').innerHTML=[[buy.length,'parcel jde koupit, '+cz(ac.toFixed(0))+' akrů'],[D.blocks.length,'souvislých bloků'],[units.toLocaleString('cs-CZ'),'bytů by se sem vešlo',1],[D.sale.length,'nabídek na trhu, z toho '+D.sale.filter(s=>s.v==='chytry').length+' chytrý nákup']].map(f=>`<div class="${f[2]?'y':''}"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+ // growth
+ const by={};D.nb.forEach(n=>{if(RES.includes(n.t))by[n.y]=(by[n.y]||0)+n.u;});
  const yrs=Object.keys(by).sort(),mx=Math.max(...Object.values(by));
- document.getElementById('nbU').textContent=nbU.toLocaleString('cs-CZ');document.getElementById('nbN').textContent=D.nb.length;
- document.getElementById('chU').innerHTML=yrs.map(y=>`<div class="cr"><span>${y}</span><div class="b" style="width:${by[y]/mx*100}%"></div><span>${by[y]}</span></div>`).join('');
- const pm=Math.max(...D.price.map(p=>p[2]));
- document.getElementById('chP').innerHTML=D.price.map(p=>`<div class="cr"><span>${p[0].replace('–',' až ')}</span><div class="b dk" style="width:${p[2]/pm*100}%"></div><span>$${p[2]}/sqft</span></div>`).join('')+`<div class="cr"><span>Nabídka 2026</span><div class="b" style="width:100%;max-width:100%"></div><span>$49/sqft</span></div>`;
- document.getElementById('pipe').innerHTML=D.pipe.map(p=>`<div class="pi"><span class="st" style="background:${PST[p.st][0]};color:${PST[p.st][1]}">${p.st}</span><span><b>${esc(p.n)}</b>, ${esc(p.d)} <a class="src" href="${esc(p.src)}">zdroj</a></span></div>`).join('');
- document.getElementById('ownT').innerHTML='<tr><th>Vlastník</th><th>Co dělá</th><th>Parcel</th><th>Akrů</th><th>Koupeno</th><th>Odhad</th></tr>'+D.asm.map(a=>`<tr><td><b>${esc(a.disp)}</b></td><td><span class="cat" style="background:${CAT[a.cat][0]}">${CAT[a.cat][1]}</span><br>${esc(a.status)}${a.src?` <a class="src" href="${esc(a.src)}">zdroj</a>`:''}</td><td>${a.n}</td><td>${cz(a.ac)}</td><td>${a.first===a.last?a.last:a.first+' až '+a.last}</td><td>${musd(a.est)}</td></tr>`).join('');
- document.getElementById('mf').textContent='× '+cz(D.MF);document.getElementById('nc').textContent=D.ncom;
- const north=D.blocks.filter(b=>b.hmax<18).slice(0,6),south=D.blocks.filter(b=>b.hmax>=18).slice(0,4);
- const sum=(a,k)=>a.reduce((s,b)=>s+b[k],0);
- document.getElementById('clus').innerHTML=`Sever (4 patra): ${north.length} nejlepších bloků, ${cz(sum(north,'ac').toFixed(1))} ac, rozpočet ${musd(sum(north,'est'))} až ${musd(sum(north,'top'))}.<br>Jih u downtownu (až 18 pater): ${south.length} bloky, ${cz(sum(south,'ac').toFixed(1))} ac, rozpočet ${musd(sum(south,'est'))} až ${musd(sum(south,'hi'))}.`;
+ document.getElementById('nbU').textContent=nbU.toLocaleString('cs-CZ');
+ document.getElementById('chU').innerHTML=yrs.map(y=>`<div><em>${by[y]}</em><i style="height:${by[y]/mx*82}%"></i></div>`).join('');
+ document.getElementById('chY').innerHTML=yrs.map(y=>`<span>${String(y).slice(2)}</span>`).join('');
+ const pr=[...D.price.map(p=>[p[0].replace('–',' až '),p[2]]),['Nabídky 2026',49,1]],pm=Math.max(...pr.map(p=>p[1]));
+ document.getElementById('chP').innerHTML=pr.map(p=>`<div class="${p[2]?'o':''}"><span>${p[0]}</span><i style="width:${p[1]/pm*100}%"></i><b>$${p[1]}</b></div>`).join('');
+ document.getElementById('pipe').innerHTML=D.pipe.map(p=>`<li><span class="chip" style="background:${PST[p.st][0]};color:${PST[p.st][1]}">${p.st}</span><span><b>${esc(p.n)}</b><br><span class="d">${esc(p.d)}</span></span></li>`).join('');
+ // sale
+ const VC2={chytry:['#2F7D4E','Chytrý nákup'],zvazit:['#E39B17','Zvážit'],doplnek:['#64748B','Jen jako doplněk']},o2={chytry:0,zvazit:1,doplnek:2};
+ const SS=[...D.sale].sort((a,b)=>o2[a.v]-o2[b.v]||(a.ppu||a.ppu_est)-(b.ppu||b.ppu_est));
+ const price=s=>s.price?msale(s.price)+(s.price_hi?' až '+msale(s.price_hi):''):'na dotaz';
+ const ppu=s=>s.ppu?usd(s.ppu)+(s.ppu_hi?' až '+usd(s.ppu_hi):''):'~'+usd(Math.round(s.ppu_est/1000)*1000);
+ const links=s=>s.src.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join('');
+ const f=SS[0],maxU=Math.max(...SS.map(s=>s.ppu||s.ppu_est));
+ const mark=(v,c)=>`<i style="left:${Math.min(98,v/maxU*100)}%;background:${c}"></i>`;
+ document.getElementById('feat').innerHTML=`<div class="feat"><div class="hd"><span class="chip" style="background:#fff;color:${VC2[f.v][0]}">${VC2[f.v][1]}</span><h3>${esc(f.n)}</h3><p>${esc(f.a)}</p></div><div class="bd">
+  <div class="kv"><div><b>${price(f)}</b><span>nabídková cena</span></div><div><b>${cz(f.ac)} ac</b><span>${f.units} bytů podle inzerátu</span></div><div><b>${ppu(f)}</b><span>pozemek na byt</span></div></div>
+  <div class="vs">Cena za byt proti mediánu našich bloků (${usd(D.sale_bench)}, žlutá)<div class="track">${mark(D.sale_bench,'#FFC83D')}${mark(f.ppu,'#2F7D4E')}</div></div>
+  <ul class="ul">${f.why.map(w=>`<li>${esc(w)}</li>`).join('')}${f.flags.map(w=>`<li class="f">${esc(w)}</li>`).join('')}</ul><div class="links">${links(f)}</div></div></div>`;
+ document.getElementById('others').innerHTML=SS.slice(1).map(s=>`<div class="oth" style="border-left-color:${VC2[s.v][0]}"><div class="t"><h3>${esc(s.n)}</h3><span class="pr">${price(s)}</span></div>
+  <p><span class="chip" style="background:${VC2[s.v][0]};color:#fff">${VC2[s.v][1]}</span>&nbsp; ${cz(s.ac)} ac, ${s.units} bytů, ${ppu(s)} na byt${s.ppu?'':' podle odhadu'}</p>
+  <ul>${s.why.slice(0,1).map(w=>`<li>${esc(w)}</li>`).join('')}${s.flags.slice(0,1).map(w=>`<li style="color:var(--mut)">${esc(w)}</li>`).join('')}</ul><div class="links">${links(s)}</div></div>`).join('');
+ // vision compare
  const C2=D.concept,tu=C2.reduce((s,c)=>s+c.units,0),tb=C2.reduce((s,c)=>s+c.base,0),ta=C2.reduce((s,c)=>s+c.ac,0),tl=C2.reduce((s,c)=>s+c.land,0);
- document.getElementById('conK').innerHTML=[[tu.toLocaleString('cs-CZ')+' bytů','při max. hustotě',1],[tb.toLocaleString('cs-CZ')+' bytů','bez přezonování'],[Math.round(tu/ta)+' / ac','hustota (Gasworx ~100)'],[cz(ta.toFixed(1))+' ac','ve '+C2.length+' blocích'],[usd(Math.round(tl/tu/100)*100),'pozemek na byt průměrně']].map(s=>`<div class="kpi${s[2]?' hl':''}"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
- document.getElementById('conT').innerHTML='<tr><th>Blok</th><th>Akrů</th><th>Pater</th><th>Bytů max</th><th>Bez přezonování</th><th>Pozemky</th><th>Pozemek na byt</th></tr>'+C2.slice(0,15).map(c=>`<tr><td><b>Blok ${c.i}</b>${c.park?' · park':''}${c.tfl?' · věž':''}</td><td>${cz(c.ac)}</td><td>${c.fl}</td><td><b>${c.units}</b></td><td>${c.base}</td><td>${musd(c.land)}</td><td>${usd(c.lpu)}</td></tr>`).join('')+`<tr><td><b>Všech ${C2.length} bloků</b></td><td>${cz(ta.toFixed(1))}</td><td></td><td><b>${tu.toLocaleString('cs-CZ')}</b></td><td>${tb.toLocaleString('cs-CZ')}</td><td>${musd(tl)}</td><td>${usd(Math.round(tl/tu))}</td></tr>`;
- document.getElementById('bench').textContent=usd(D.sale_bench);const VC2={chytry:['#16a34a','Chytrý nákup'],zvazit:['#f59e0b','Zvážit'],doplnek:['#64748b','Jen jako doplněk']},o2={chytry:0,zvazit:1,doplnek:2};
- document.getElementById('saleC').innerHTML=[...D.sale].sort((a,b)=>o2[a.v]-o2[b.v]).map(s=>`<div class="box" style="border-top:4px solid ${VC2[s.v][0]}"><span class="cat" style="background:${VC2[s.v][0]}">${VC2[s.v][1]}</span><h3 style="margin-top:6px">${esc(s.n)}</h3><p class="mut" style="margin:0">${esc(s.a)}</p>
- <div class="gx"><div><b>${s.price?msale(s.price)+(s.price_hi?' až '+msale(s.price_hi):''):'na dotaz'}</b>cena</div><div><b>${cz(s.ac)} ac</b>${s.units} bytů</div><div><b>${s.ppu?usd(s.ppu)+(s.ppu_hi?' až '+usd(s.ppu_hi):''):'~'+usd(Math.round(s.ppu_est/1000)*1000)}</b>${s.ppu?'za byt':'za byt podle odhadu'}</div></div>
- <ul class="les" style="font-size:14px">${s.why.map(w=>`<li>${esc(w)}</li>`).join('')}${s.flags.map(w=>`<li class="mut">${esc(w)}</li>`).join('')}</ul><p class="src">${s.src.map(x=>`<a href="${esc(x[1])}">${esc(x[0])}</a>`).join(' · ')}</p></div>`).join('');
- const S=[['Sarasota County Property Appraiser, parcely, budovy a prodeje','https://www.sc-pa.com'],['City of Sarasota, databáze projektů (Developments)','https://www.sarasotafl.gov/government/development-services'],['USAFacts, populace North Port metro 2025','https://usafacts.org/answers/how-many-people-live-in-the-us/metro-area/north-port-fl/'],['Business Observer, rekord letiště SRQ 2025','https://www.businessobserverfl.com/news/2026/jan/13/sarasota-airport-record-traffic/'],['Observer, počet cestujících vs 2019','https://www.yourobserver.com/news/2026/jan/13/airport-passenger-count-record'],['Yahoo News, výstavba v downtownu $786 M','https://www.yahoo.com/news/downtown-sarasota-boom-780-million-080054665.html'],['Observer, Calypso schváleno 3:2','https://www.yourobserver.com/news/2023/dec/15/concerns-factory-appeal-tamiami-apartments-approval'],['Observer, zamítnutí 1701 a 1715 N Tamiami','https://www.yourobserver.com/news/2025/jul/24/tamiami-trail-apartment-plan-denied/'],['Observer, MCRT na 1716 až 1770 N Tamiami','https://www.yourobserver.com/news/2025/feb/23/new-multifamily-development-north-trail'],['Business Observer, Palsar nabízí 300 N Tamiami','https://www.businessobserverfl.com/news/2026/sep/22/property-near-quay-sarasota-hits-market/'],['LoopNet, Allamanda Motel a Sun Dial','https://www.loopnet.com/Listing/address/32792662'],['Business Observer, Saravela','https://www.businessobserverfl.com/news/2026/jul/24/saravela-sarasota-makes-progress/'],['Florida YIMBY, One Park Sarasota','https://floridayimby.com/?p=37855'],['City of Sarasota, Live Local Act','https://www.sarasotafl.gov/Department-Pages/Development-Services/Development-Review/Live-Local-Act'],['Observer, Adagio 18 pater přes Live Local','https://www.yourobserver.com/news/2025/jul/04/live-local-condo-towers-drc/'],['CoStar, Gasworx budovy a nájmy','https://www.costar.com/article/30783405'],['Business Observer, Olivette 10 pater','https://www.businessobserverfl.com/news/2026/apr/17/gasworx-tallest-residential-building-milestone/'],['Business Observer, Barrio Park a partneři Gasworx','https://www.businessobserverfl.com/news/2026/dec/02/construction-begins-park-ybor-city-gasworx/'],['WUSF, úvěr $182 M a vstup PPF','https://www.wusf.org/economy-business/2025-02-12/gasworx-development-planned-for-ybor-secures-182m-loan-to-get-construction-rolling'],['Property Forum, PPF většinový podíl ve fázi Gasworx','https://property-forum.eu/news/ppf-acquires-stake-in-mixed-used-development-in-florida/19546'],['Live Nation, koncertní sál v Gasworx','https://news.livenationentertainment.com/news/gasworx-district-plans-new-4300-capacity-music-venue'],['City of Sarasota, bonus hustoty MU‑3','https://www.sarasotafl.gov/Department-Pages/Planning/Housing-Affordability/Corridors-Attainable-Housing-Density-Bonus-Program'],['City of Sarasota, bonus hustoty downtown','https://www.sarasotafl.gov/government/planning/housing-affordability/downtown-attainable-housing-density-bonus-program'],['Traded, prodej The Crossing at Palm Aire','https://traded.co/deals/florida/multifamily/sale/broad-creek-capital-hillridge-capital-and-abod-capital-solutions-acquire-315-unit-sarasota-multifamily-for-67-million/'],['Multi‑Housing News, prodej The DeSota','https://www.multihousingnews.com/post/tampa-bay-luxury-community-trades-for-80m/'],['Florida Apartment Association, náklady na byt','https://assets.noviams.com/novi-file-uploads/faa/Advocacy/Hows_an_Apartment_Community_Developed_in_Florida__Development_Flowchart.pdf'],['Sarasota Magazine, neobsazenost podle HUD','https://www.sarasotamagazine.com/home-and-real-estate/2026/03/tallevast-apartments-live-local-act-new-development']];
- document.getElementById('srcL').innerHTML=S.map(s=>`<li><a href="${s[1]}">${esc(s[0])}</a></li>`).join('');
+ const rows=[['Plocha','50 akrů','<b>'+cz(ta.toFixed(0))+' akrů</b> ve '+C2.length+' blocích'],['Byty','kolem 5 000','<b>'+tu.toLocaleString('cs-CZ')+'</b> při plném bonusu, '+tb.toLocaleString('cs-CZ')+' bez přezonování'],['Hustota','zhruba 100 bytů na akr','<b>'+Math.round(tu/ta)+'</b> bytů na akr'],['Výška','5 až 10 pater','5 pater, u downtownu až 18'],['Pozemek na byt','','<b>'+usd(Math.round(tl/tu/100)*100)+'</b> průměrně podle odhadu']];
+ document.getElementById('cmp').innerHTML='<div></div><div class="h">Gasworx, Tampa</div><div class="h us">North Trail, Sarasota</div>'+rows.map(r=>`<div class="k">${r[0]}</div><div>${r[1]||'–'}</div><div class="us">${r[2]}</div>`).join('');
+ document.getElementById('conT').innerHTML='<tr><th>Blok</th><th>Akrů</th><th>Pater</th><th>Bytů</th><th>Bez přezonování</th><th>Pozemky</th><th>Pozemek na byt</th></tr>'+C2.slice(0,12).map(c=>`<tr><td><b>Blok ${c.i}</b>${c.park?', park':''}${c.tfl?', věž':''}</td><td>${cz(c.ac)}</td><td>${c.fl}</td><td><b>${c.units}</b></td><td>${c.base}</td><td>${musd(c.land)}</td><td>${usd(c.lpu)}</td></tr>`).join('')+`<tr class="tot"><td>Všech ${C2.length} bloků</td><td>${cz(ta.toFixed(1))}</td><td></td><td>${tu.toLocaleString('cs-CZ')}</td><td>${tb.toLocaleString('cs-CZ')}</td><td>${musd(tl)}</td><td>${usd(Math.round(tl/tu))}</td></tr>`;
+ // ladder
+ document.querySelectorAll('.stack').forEach(s=>{s.innerHTML='<i></i>'.repeat(+s.dataset.f);});
+ // owners
+ const OC=[['sell','Nabízí k prodeji'],['hold','Drží dlouho a nic neplánuje'],['buy','Skupuje, projekt zatím nemá'],['dev','Staví nebo má projekt']];
+ document.getElementById('own').innerHTML=OC.map(([k,t])=>{const a=D.asm.filter(x=>x.cat===k);return a.length?`<div><h3><i class="sw" style="background:${CAT[k][0]};border-radius:50%"></i>${t}</h3><ul>${a.map(x=>`<li><b>${esc(x.disp)}</b><div class="m">${x.n} parcel, ${cz(x.ac)} ac, koupeno ${x.first===x.last?x.last:x.first+' až '+x.last}. ${esc(x.status)}</div></li>`).join('')}</ul></div>`:'';}).join('');
+ heroStrip();
 }
+function heroStrip(){
+ const cv=document.getElementById('strip'),box=cv.parentElement;
+ const img=new Image();img.src='base.jpg';const SATI={};D.sat.forEach(q=>{const im=new Image();im.onload=()=>draw();im.src=q.f;SATI[q.f]=im;});
+ const draw=()=>{const W=box.clientWidth,H=box.clientHeight,dpr=Math.min(devicePixelRatio,2);cv.width=W*dpr;cv.height=H*dpr;const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);
+  const pts=D.road.flat(),xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
+  const y0=Math.min(...ys)-250,y1=Math.max(...ys)+250,xc=(Math.min(...xs)+Math.max(...xs))/2,vh=y1-y0,vw=vh*W/H,x0=xc-vw/2;
+  const s=H/vh,X=x=>(x-x0)*s,Y=y=>(y1-y)*s,B=D.base;
+  if(img.complete&&img.naturalWidth){const iw=img.naturalWidth,ih=img.naturalHeight,bx0=B.cx-B.w/2,by1=B.cy+B.h/2;
+   c.drawImage(img,(x0-bx0)/B.w*iw,(by1-y1)/B.h*ih,vw/B.w*iw,vh/B.h*ih,0,0,W,H);}
+  D.sat.forEach(q=>{const im=SATI[q.f];if(!im||!im.complete||!im.naturalWidth)return;c.drawImage(im,X(q.cx-q.w/2),Y(q.cy+q.h/2),q.w*s,q.h*s);});
+  c.fillStyle='rgba(10,34,38,.34)';c.fillRect(0,0,W,H);const gr=c.createLinearGradient(0,0,W*0.45,0);gr.addColorStop(0,'rgba(15,46,51,.95)');gr.addColorStop(1,'rgba(15,46,51,0)');c.fillStyle=gr;c.fillRect(0,0,W*0.45,H);
+  c.strokeStyle='rgba(255,255,255,.9)';c.lineWidth=2.5;c.lineJoin='round';D.road.forEach(l=>{c.beginPath();l.forEach((p,i)=>i?c.lineTo(X(p[0]),Y(p[1])):c.moveTo(X(p[0]),Y(p[1])));c.stroke();});
+  c.fillStyle='rgba(255,200,61,.92)';D.items.filter(f=>BUY.includes(f.k)).forEach(f=>f.r.forEach(r=>{c.beginPath();r.forEach((p,i)=>i?c.lineTo(X(p[0]),Y(p[1])):c.moveTo(X(p[0]),Y(p[1])));c.closePath();c.fill();}));
+  D.sale.forEach(q=>{c.beginPath();c.arc(X(q.c[0]),Y(q.c[1]),7,0,7);c.fillStyle='#3BD17F';c.fill();c.lineWidth=2.5;c.strokeStyle='#0F2E33';c.stroke();});
+  c.font='600 13px "Public Sans",sans-serif';c.textBaseline='middle';
+  const used=[];D.labels.forEach(l=>{const x=X(l.p[0]),y=Y(l.p[1]);if(y<14||y>H-16||x<0||x>W||used.some(u=>Math.abs(u-y)<26))return;used.push(y);const t=l.t,w=c.measureText(t).width;const right=x<W*0.6;const tx=right?Math.min(x+14,W-w-12):Math.max(x-14-w,12);
+   c.fillStyle='#fff';c.beginPath();c.arc(x,y,3.5,0,7);c.fill();c.fillStyle='rgba(15,46,51,.85)';c.fillRect(tx-6,y-11,w+12,22);c.fillStyle=l.big?'#FFC83D':'#fff';c.fillText(t,tx,y+.5);});
+ };
+ img.onload=draw;draw();new ResizeObserver(draw).observe(box);
+}
+
 const DESC={blk:'Sousedící parcely, které jdou koupit, seřazené podle skóre 0 až 100. Rozpočet je od odhadu z county po cenu podle současných nabídek.',
  asm:'Firmy s více parcelami rozdělené podle toho, co s nimi dělají. Zeleně nabízí k prodeji, modře drží a nic neplánuje, růžově skupuje, tmavě modře staví.',
  buy:'Parcely, které od 2019 změnily majitele. Barva podle roku, žlutá 2019 až červená 2026.',
@@ -386,7 +484,7 @@ function showBlock(b){fly(b.c[0],b.c[1],Math.max(220,Math.sqrt(b.ac*4047)*2.6));
  document.querySelectorAll('#info .mem').forEach(x=>x.onclick=()=>showParcel(byId[x.dataset.id]));}
 function showAsm(a){const d=Math.max(260,Math.sqrt(a.ac*4047)*3);fly(a.c[0],a.c[1],d);
  const ps=[...a.parcels].sort((x,y)=>(y.front-x.front)||(y.ac-x.ac));
- info(`<h3 style="color:${CAT[a.cat][0]}">${esc(a.disp)}</h3><p><span class="cat" style="background:${CAT[a.cat][0]}">${CAT[a.cat][1]}</span></p><p style="margin-top:6px;color:var(--ink)">${esc(a.status)}${a.src?` <a href="${esc(a.src)}">zdroj</a>`:''}</p>
+ info(`<h3 style="color:${CAT[a.cat][0]}">${esc(a.disp)}</h3><p><span class="cat" style="background:${CAT[a.cat][0]}">${CAT[a.cat][1]}</span></p><p style="margin-top:6px;color:var(--ink)">${esc(a.status)}</p>
  <table><tr><td>Parcel / akrů</td><td>${a.n} / ${cz(a.ac)}</td></tr><tr><td>Koupeno</td><td>${a.first===a.last?a.last:a.first+' až '+a.last}</td></tr><tr><td>Tržní odhad</td><td><b>${musd(a.est)}</b></td></tr></table>
  <div style="margin-top:8px">${ps.map(p=>`<div class="mem" data-id="${esc(p.id)}"><b>${esc(p.a||p.id)}</b><br>${esc(p.o)} · ${cz(p.ac)} ac · koupeno ${p.sy||'–'}${p.sp?' za '+usd(p.sp):''}</div>`).join('')}</div>`);
  document.querySelectorAll('#info .mem').forEach(x=>x.onclick=()=>{const f=byId[x.dataset.id];if(f)showParcel(f);});}
@@ -399,12 +497,12 @@ function showSale(s){const col=VC[s.v][0];
  <tr><td>Cena za byt</td><td><b>${s.ppu?usd(s.ppu)+(s.ppu_hi?' až '+usd(s.ppu_hi):''):'–'}</b></td></tr><tr><td>Laťka (sever)</td><td>${usd(D.sale_bench)}</td></tr>${s.psf?`<tr><td>Za sqft pozemku</td><td>$${cz(s.psf)}</td></tr>`:''}
  <tr><td>Náš odhad</td><td>${musd(s.est)}${s.ratio?' (cena '+cz(s.ratio)+'×)':''}</td></tr>${s.blk?`<tr><td>Blok</td><td>${s.blk} (${cz(s.blk_ac)} ac)</td></tr>`:''}</table>
  <div style="margin-top:8px;font-size:13px"><b>Proč</b><ul style="margin:4px 0 0;padding-left:16px">${s.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul><b>Pozor</b><ul style="margin:4px 0 0;padding-left:16px">${s.flags.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></div>
- <p style="margin-top:6px">${s.src.map(x=>`<a href="${esc(x[1])}">${esc(x[0])}</a>`).join(' · ')}</p>`);
+ <p style="margin-top:6px">${s.src.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(', ')}</p>`);
  hl(s.ids);}
 function showCon(c){const b=D.blocks.find(x=>x.i===c.i);fly(c.c[0],c.c[1],Math.max(260,Math.sqrt(c.ac*4047)*2.8));
  info(`<h3>Blok ${c.i} po výstavbě</h3><p>${esc(c.rule)}</p><table><tr><td>Bytů při max. hustotě</td><td><b>${c.units}</b></td></tr><tr><td>Bytů bez přezonování</td><td>${c.base}</td></tr><tr><td>Pater</td><td>${c.fl}${c.tfl?' (věž)':''}</td></tr><tr><td>Přízemí u silnice</td><td>${c.flex.toLocaleString('cs-CZ')} sqft</td></tr><tr><td>Pozemky (odhad)</td><td>${musd(c.land)}${b&&b.top>c.land?' až '+musd(b.top):''}</td></tr><tr><td>Pozemek na byt</td><td>${usd(c.lpu)}</td></tr><tr><td>Plocha</td><td>${cz(c.ac)} akru</td></tr></table>${c.park?'<p style="margin-top:8px">Uprostřed veřejný park kolem 1 akru, podobně jako Barrio Park v Gasworx.</p>':''}${b?`<p style="margin-top:8px"><a href="#" id="toB">Parcely a majitelé bloku</a></p>`:''}`);
  const tb=document.getElementById('toB');if(tb)tb.onclick=e=>{e.preventDefault();setMode('blk');showBlock(b);};}
-function showPipe(p){info(`<h3>${esc(p.n)}</h3><p><span class="cat" style="background:${PST[p.st][0]};color:${PST[p.st][1]}">${p.st}</span></p><p style="margin-top:6px;color:var(--ink)">${esc(p.d)}</p><p style="margin-top:6px"><a href="${esc(p.src)}">zdroj</a></p>`);}
+function showPipe(p){info(`<h3>${esc(p.n)}</h3><p><span class="cat" style="background:${PST[p.st][0]};color:${PST[p.st][1]}">${p.st}</span></p><p style="margin-top:6px;color:var(--ink)">${esc(p.d)}</p>`);}
 function showParcel(f){hl([f.id]);
  const rows=[['Kategorie',C[f.k][2]+(f.row===2?' (2. řada)':'')],['Blok',f.blk?'Blok '+f.blk:'–'],['Majitel',f.o],['Prodejnost',f.sale?'na prodej':Ltxt(f.L)+(f.dev?', majitel skupuje':'')],['Tržní odhad',usd(f.est)+' ('+usd(f.lo)+' až '+usd(f.hi)+')'],['Z toho pozemek (county)',usd(f.lv)],['Poslední prodej',f.sp?usd(f.sp)+(f.sy?' ('+f.sy+')':''):'–'],['Budova',(f.ty||'–')+(f.yr?', '+f.yr:'')+(f.k!=='vacant'?', '+f.fl+' p.':'')],['Zóna / max. výška',(f.z||'–')+' / '+f.hmax+' pater'],['Výměra',cz(f.ac)+' akru'],['Kontrola',f.sv||'–'],['Projekt u města',f.proj||'žádný']];
  info(`<h3>${esc(f.a||f.id)}</h3><p>Parcela ${esc(f.id)}</p><table>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table>${f.blk?`<p style="margin-top:8px"><a href="#" id="toB">Celý blok ${f.blk}</a></p>`:''}`);
